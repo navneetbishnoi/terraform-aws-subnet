@@ -118,7 +118,7 @@ This project is licensed under the **MIT** License - see the [LICENSE](https://g
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_private-labels"></a> [private-labels](#module\_private-labels) | git::https://github.com/navneetbishnoi/terraform-aws-labels.git | v1.0.0 |
+| <a name="module_private-labels"></a> [private-labels](#module\_private-labels) | ../terraform-aws-labels | n/a |
 | <a name="module_public-labels"></a> [public-labels](#module\_public-labels) | git::https://github.com/navneetbishnoi/terraform-aws-labels.git | v1.0.0 |
 
 ## Resources
