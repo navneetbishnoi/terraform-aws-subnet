@@ -105,14 +105,14 @@ This project is licensed under the **MIT** License - see the [LICENSE](https://g
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.8.5 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | 6.5.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.13.0 |
 | <a name="requirement_tls"></a> [tls](#requirement\_tls) | 4.1.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.5.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.13.0 |
 
 ## Modules
 
@@ -125,25 +125,25 @@ This project is licensed under the **MIT** License - see the [LICENSE](https://g
 
 | Name | Type |
 |------|------|
-| [aws_eip.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/eip) | resource |
-| [aws_flow_log.private_subnet_flow_log](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/flow_log) | resource |
-| [aws_flow_log.public_subnet_flow_log](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/flow_log) | resource |
-| [aws_nat_gateway.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/nat_gateway) | resource |
-| [aws_network_acl.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl) | resource |
-| [aws_network_acl.public](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl) | resource |
-| [aws_network_acl_rule.private_inbound](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl_rule) | resource |
-| [aws_network_acl_rule.private_outbound](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl_rule) | resource |
-| [aws_network_acl_rule.public_inbound](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl_rule) | resource |
-| [aws_network_acl_rule.public_outbound](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/network_acl_rule) | resource |
-| [aws_route.nat_gateway](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route) | resource |
-| [aws_route.public](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route) | resource |
-| [aws_route.public_ipv6](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route) | resource |
-| [aws_route_table.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route_table) | resource |
-| [aws_route_table.public](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route_table) | resource |
-| [aws_route_table_association.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route_table_association) | resource |
-| [aws_route_table_association.public](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/route_table_association) | resource |
-| [aws_subnet.private](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/subnet) | resource |
-| [aws_subnet.public](https://registry.terraform.io/providers/hashicorp/aws/6.5.0/docs/resources/subnet) | resource |
+| [aws_eip.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/eip) | resource |
+| [aws_flow_log.private_subnet_flow_log](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/flow_log) | resource |
+| [aws_flow_log.public_subnet_flow_log](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/flow_log) | resource |
+| [aws_nat_gateway.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/nat_gateway) | resource |
+| [aws_network_acl.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl) | resource |
+| [aws_network_acl.public](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl) | resource |
+| [aws_network_acl_rule.private_inbound](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl_rule) | resource |
+| [aws_network_acl_rule.private_outbound](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl_rule) | resource |
+| [aws_network_acl_rule.public_inbound](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl_rule) | resource |
+| [aws_network_acl_rule.public_outbound](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/network_acl_rule) | resource |
+| [aws_route.nat_gateway](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route) | resource |
+| [aws_route.public](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route) | resource |
+| [aws_route.public_ipv6](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route) | resource |
+| [aws_route_table.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table) | resource |
+| [aws_route_table.public](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table) | resource |
+| [aws_route_table_association.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table_association) | resource |
+| [aws_route_table_association.public](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table_association) | resource |
+| [aws_subnet.private](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet) | resource |
+| [aws_subnet.public](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet) | resource |
 
 ## Inputs
 
