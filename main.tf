@@ -10,7 +10,7 @@ locals {
 ## Labels module called that will be used for naming and tags.
 ##-----------------------------------------------------------------------------
 module "private-labels" {
-  source      = "../terraform-aws-labels"
+  source      = "git::https://github.com/navneetbishnoi/terraform-aws-labels.git?ref=v1.0.1"
   name        = var.name
   repository  = var.repository
   environment = var.environment
@@ -23,7 +23,7 @@ module "private-labels" {
 }
 
 module "public-labels" {
-  source = "git::https://github.com/navneetbishnoi/terraform-aws-labels.git?ref=v1.0.0"
+  source = "git::https://github.com/navneetbishnoi/terraform-aws-labels.git?ref=v1.0.1"
 
   name        = var.name
   repository  = var.repository

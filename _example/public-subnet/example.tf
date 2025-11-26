@@ -7,7 +7,7 @@ provider "aws" {
 ## Vpc Module call.
 ##-----------------------------------------------------------------------------
 module "vpc" {
-  source                              = "git::https://github.com/navneetbishnoi/terraform-aws-vpc.git?ref=v1.0.0"
+  source                              = "git::https://github.com/navneetbishnoi/terraform-aws-vpc.git?ref=v1.0.2"
   name                                = "app"
   environment                         = "test"
   cidr_block                          = "10.0.0.0/16"
